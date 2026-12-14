@@ -8,8 +8,8 @@ SELECT DISTINCT
 
 cte_cast_country AS(
 SELECT
-  CAST(country_code AS_STRING) AS country_code,
-  CAST(country_name AS_STRING) AS country_name
+  CAST(country_code AS STRING) AS country_code,
+  CAST(country_name AS STRING) AS country_name
 FROM cte_read_country
 )
 
