@@ -27,3 +27,67 @@ Happy modeling!
 [0m13:36:05.480680 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1602835e00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f16047fdeb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f160277bf00>]}
 [0m13:36:05.480966 [debug] [MainThread]: Flushing usage events
 [0m13:36:06.303945 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:53:39.565584 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a30e7d56120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a30e9f7ae90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a30e6d7bb10>]}
+
+
+============================== 17:53:39.567809 | 535b73f2-4a5f-43c7-aac9-0da3eb3addeb ==============================
+[0m17:53:39.567809 [info ] [MainThread]: Running with dbt=1.10.13
+[0m17:53:39.568192 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'introspect': 'True', 'use_colors': 'True', 'empty': 'False', 'printer_width': '80', 'target_path': 'None', 'partial_parse': 'True', 'log_path': 'logs', 'no_print': 'None', 'fail_fast': 'False', 'log_format': 'default', 'write_json': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt compile', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'cache_selected_only': 'False', 'static_parser': 'True', 'debug': 'False', 'profiles_dir': '/home/milo/.dbt'}
+[0m17:53:39.568478 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/milo/Documents/data_engineering/dbt/dbt_test/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:53:39.568912 [debug] [MainThread]: Resource report: {"command_name": "compile", "command_success": false, "command_wall_clock_time": 0.03920747, "process_in_blocks": "0", "process_kernel_time": 0.061986, "process_mem_max_rss": "101804", "process_out_blocks": "16", "process_user_time": 0.740839}
+[0m17:53:39.569164 [debug] [MainThread]: Command `dbt compile` failed at 17:53:39.569113 after 0.04 seconds
+[0m17:53:39.569345 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a30e6bbce90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a30e6e0fd10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a30e6cbd9d0>]}
+[0m17:53:39.569546 [debug] [MainThread]: Flushing usage events
+[0m17:53:40.586322 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:59:29.956961 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6929bd2120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e692bd76e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6928bfbb10>]}
+
+
+============================== 17:59:29.960429 | a987c3db-453c-4dea-b346-f69747ba4827 ==============================
+[0m17:59:29.960429 [info ] [MainThread]: Running with dbt=1.10.13
+[0m17:59:29.961068 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'no_print': 'None', 'introspect': 'True', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'version_check': 'True', 'log_cache_events': 'False', 'write_json': 'True', 'indirect_selection': 'eager', 'empty': 'False', 'invocation_command': 'dbt compile', 'cache_selected_only': 'False', 'debug': 'False', 'warn_error': 'None', 'profiles_dir': '/home/milo/.dbt', 'log_path': 'logs', 'use_colors': 'True', 'fail_fast': 'False', 'log_format': 'default', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'static_parser': 'True'}
+[0m17:59:29.961604 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/milo/Documents/data_engineering/dbt/dbt_test/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:59:29.962383 [debug] [MainThread]: Resource report: {"command_name": "compile", "command_success": false, "command_wall_clock_time": 0.04042488, "process_in_blocks": "0", "process_kernel_time": 0.046033, "process_mem_max_rss": "101768", "process_out_blocks": "8", "process_user_time": 0.771569}
+[0m17:59:29.962928 [debug] [MainThread]: Command `dbt compile` failed at 17:59:29.962786 after 0.04 seconds
+[0m17:59:29.963423 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6928a38e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6928c8bd10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6928b3d9d0>]}
+[0m17:59:29.964076 [debug] [MainThread]: Flushing usage events
+[0m17:59:31.069296 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:00:47.282958 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee20c3d2120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee20e576e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee20b3fbb10>]}
+
+
+============================== 18:00:47.286453 | 15e94140-6d88-4252-b490-5586090802d3 ==============================
+[0m18:00:47.286453 [info ] [MainThread]: Running with dbt=1.10.13
+[0m18:00:47.286807 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'log_format': 'default', 'indirect_selection': 'eager', 'empty': 'False', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'quiet': 'False', 'debug': 'False', 'no_print': 'None', 'printer_width': '80', 'partial_parse': 'True', 'log_cache_events': 'False', 'warn_error': 'None', 'log_path': 'logs', 'target_path': 'None', 'invocation_command': 'dbt compile', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'version_check': 'True', 'profiles_dir': '/home/milo/.dbt', 'write_json': 'True'}
+[0m18:00:47.287105 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/milo/Documents/data_engineering/dbt/dbt_test/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:00:47.287515 [debug] [MainThread]: Resource report: {"command_name": "compile", "command_success": false, "command_wall_clock_time": 0.03965793, "process_in_blocks": "0", "process_kernel_time": 0.06989, "process_mem_max_rss": "101944", "process_out_blocks": "16", "process_user_time": 0.73984}
+[0m18:00:47.287801 [debug] [MainThread]: Command `dbt compile` failed at 18:00:47.287740 after 0.04 seconds
+[0m18:00:47.287991 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee20b238e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee20b48bd10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ee20b33d9d0>]}
+[0m18:00:47.288198 [debug] [MainThread]: Flushing usage events
+[0m18:00:48.392570 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:01:05.164442 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78b1e35d2120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78b1e5776e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78b1e25fbb10>]}
+
+
+============================== 18:01:05.168146 | d36479d5-59ec-4fb0-9967-51ed43e28648 ==============================
+[0m18:01:05.168146 [info ] [MainThread]: Running with dbt=1.10.13
+[0m18:01:05.168808 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'debug': 'False', 'partial_parse': 'True', 'static_parser': 'True', 'write_json': 'True', 'target_path': 'None', 'log_path': 'logs', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'use_colors': 'True', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/home/milo/.dbt', 'invocation_command': 'dbt compile', 'warn_error': 'None', 'fail_fast': 'False', 'introspect': 'True'}
+[0m18:01:05.169332 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /home/milo/Documents/data_engineering/dbt/dbt_test/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:01:05.170082 [debug] [MainThread]: Resource report: {"command_name": "compile", "command_success": false, "command_wall_clock_time": 0.04181373, "process_in_blocks": "0", "process_kernel_time": 0.056012, "process_mem_max_rss": "101944", "process_out_blocks": "0", "process_user_time": 0.756168}
+[0m18:01:05.170678 [debug] [MainThread]: Command `dbt compile` failed at 18:01:05.170547 after 0.04 seconds
+[0m18:01:05.171125 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78b1e2438e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78b1e268bd10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78b1e253d9d0>]}
+[0m18:01:05.171621 [debug] [MainThread]: Flushing usage events
+[0m18:01:05.706987 [debug] [MainThread]: An error was encountered while trying to flush usage events
