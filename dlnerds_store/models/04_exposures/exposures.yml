@@ -1,0 +1,26 @@
+version: 2
+
+exposures:
+
+  - name: sales_dashboard
+    label: Sales Dashboard
+    type: dashboard
+    maturity: high
+    description: Dashboard for sales performance.
+
+    url: https://bi.company.com/dashboards/sales
+
+    owner:
+      name: Analytics Team
+      email: analytics@company.com
+
+    depends_on:
+      - ref('dim_customer')
+      - ref('dim_product')
+      - ref('fact_sales')
+
+    tags:
+      - bi
+      - sales
+      - analytics
+      - marketing

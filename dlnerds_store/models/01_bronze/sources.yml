@@ -5,8 +5,7 @@ sources:
     database: dlnerds_store
     schema: 01_bronze
     tables:
-      - name: country_raw
       - name: customer_raw
       - name: product_raw
       - name: sales_raw
-
+      - name: country_raw

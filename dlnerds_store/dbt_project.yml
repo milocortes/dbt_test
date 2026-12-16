@@ -1,16 +1,8 @@
-
-# Name your project! Project names should contain only lowercase characters
-# and underscores. A good package name should reflect your organization's
-# name or the intended use of these models
 name: 'dlnerds_store'
 version: '1.0.0'
 
-# This setting configures which "profile" dbt uses for this project.
 profile: 'dlnerds_store'
 
-# These configurations specify where dbt should look for different types of files.
-# The `model-paths` config, for example, states that models in this project can be
-# found in the "models/" directory. You probably won't need to change these!
 model-paths: ["models"]
 analysis-paths: ["analyses"]
 test-paths: ["tests"]
@@ -18,35 +10,43 @@ seed-paths: ["seeds"]
 macro-paths: ["macros"]
 snapshot-paths: ["snapshots"]
 
-clean-targets:         # directories to be removed by `dbt clean`
+vars:
+  sales_start_date: '2020-01-01'
+
+clean-targets:
   - "target"
   - "dbt_packages"
 
 seeds:
   dlnerds_store:
     +schema: 01_bronze
-# Configuring models
-# Full documentation: https://docs.getdbt.com/docs/configuring-models
 
-# In this example config, we tell dbt to build all models in the example/
-# directory as views. These settings can be overridden in the individual model
-# files using the `{{ config(...) }}` macro.
 models:
   dlnerds_store:
-    # Config indicated by + and applies to all files under models/example/
     01_bronze:
       +enabled: true
       +materialized: table
       +schema: 01_bronze
-      +tags: ["bronze"]
+      +tags: ['bronze']
       +docs:
-        node_color: "CD7F32"
+        node_color: '#CD7F32'
+      +grants: 
+        select: ['data engineer']
     02_silver:
       +enabled: true
       +materialized: table
       +schema: 02_silver
-      +tags: ["silver"]
+      +tags: ['silver']
       +docs:
-        node_color: "silver"
-
-
+        node_color: 'silver'
+      +grants: 
+        select: ['data engineer']
+    03_gold:
+      +enabled: true
+      +materialized: view
+      +schema: 03_gold
+      +tags: ['gold']
+      +docs:
+        node_color: 'gold'
+      +grants: 
+        select: ['data engineer', 'data analyst']
